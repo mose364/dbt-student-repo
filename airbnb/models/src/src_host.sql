@@ -1,4 +1,4 @@
-with hosts as (select * from AIRBNB.RAW.RAW_HOSTS)
+with hosts as (select * from {{source('airbnb','hosts')}})
 select id as host_id,
 name as host_name,
 is_superhost,
