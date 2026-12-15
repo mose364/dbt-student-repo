@@ -1,0 +1,1 @@
+{{select_nights_above_ten('dim_listings_cleansed','minimum_nights')}}

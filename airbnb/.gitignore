@@ -1,7 +1,20 @@
 
+# dbt profiles and secrets
+profiles.yml
+.user.yml
+*.p8
+*.pub
+snowflake_pub_key.txt
+
+# logs and dbt artifacts
+logs/
 target/
 dbt_packages/
-logs/
+package-lock.yml
+
+# environment / python
 .env
+venv/
+__pycache__/
+*.pyc
 dbt_internal_packages/
-profiles.yml/
