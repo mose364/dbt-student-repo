@@ -16,3 +16,8 @@ This is the accepted price per night.
 * rounded to 2 decimal places 
 * converted to number
 {% enddocs %}
+
+
+{% docs hosts_cleansed %}
+Cleansed table for the Airbnb hosts
+{% enddocs %}

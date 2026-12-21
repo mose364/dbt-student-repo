@@ -14,14 +14,8 @@ SELECT
     ELSE minimum_nights
   END AS minimum_nights,
   host_id,
-  REPLACE(
-    price_str,
-    '$'
-  ) :: NUMBER(
-    10,
-    2
-  ) AS price,
-  created_at,
+  REPLACE(price_str, '$') :: NUMBER(10,2) :: REAL AS price,
+  CAST(created_at AS DATE) AS created_at,
   updated_at
 FROM
   src_listings

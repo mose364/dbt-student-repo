@@ -1,6 +1,6 @@
 {{config(materialized='incremental',on_schema_change='fail',
 incremental_strategy='merge',
-unique_key= 'review_id'
+unique_key= 'review_id')
 }}
 with src_reviews as ( select * from {{ref('src_reviews')}})
 select 
