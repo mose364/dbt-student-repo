@@ -1,5 +1,5 @@
 {{ config(
-  materialized = 'table',
+  materialized = 'table',tags=['facts']
 ) }}
 
 WITH fct_reviews AS (
